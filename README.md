@@ -111,7 +111,8 @@ I am a **Product Manager and Founder** who builds and ships products from zero t
       <p><b>"No clause, no charge." — B2B Contract-to-Stripe Billing Verification &amp; Buyer Pre-Invoice Portal</b></p>
       <p>Team build co-authored with <b>Abhishek Yadav</b>. Parses signed SaaS PDF order forms with verbatim clause quote checks, compiles terms into Stripe Billing (Meters, Subscription Schedules, prepaid Credit Grants), verifies 6 usage scenarios across Stripe Test Clocks behind a <b>Notary Gate</b>, and gives buyers a clause-linked invoice portal (<code>/portal/[id]</code>) with live Stripe Credit Notes. Also includes idempotent usage ingest and a failed-renewal exception queue.</p>
       <p><b>Stack:</b> <code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>Stripe SDK 23</code> <code>Drizzle (SQLite/PG)</code> <code>unpdf</code></p>
-      <a href="https://github.com/ydvabhee/Owlditor"><b>View Shared Repository (ydvabhee/Owlditor) ↗</b></a>
+      <p><b>My contributions:</b> Authored the Operate Loop foundation in <a href="https://github.com/ydvabhee/Owlditor/pull/1">PR #1</a> — idempotent usage ingest (<code>POST /api/usage</code>), failed-renewal exception queue (<code>POST /api/watch</code>, <code>GET /api/exceptions</code>), dual SQLite/PostgreSQL schema updates, and unit tests.</p>
+      <a href="https://github.com/ydvabhee/Owlditor"><b>View Shared Repository (ydvabhee/Owlditor) ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/ydvabhee/Owlditor/pull/1"><b>View Merged PR #1 ↗</b></a>
     </td>
   </tr>
 </table>
