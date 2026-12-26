@@ -55,13 +55,13 @@ I am a **Product Manager and Founder** who builds and ships products from zero t
       <h3>🛠️ SpecForge</h3>
       <p><b>Autonomous Discovery-to-Spec Engine</b></p>
       <p>A 3-stage agent pipeline converting customer discovery calls into master PRDs, Gherkin BDD stories, and Linear tickets. Features 1-click PRD export & 3-scenario testing.</p>
-      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Linear SDK</code> <code>SQLite</code></p>
+      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Linear API</code> <code>JSON file store</code></p>
       <a href="https://harshit.buzz/SpecForge"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/SpecForge"><b>GitHub Repo ⭐ →</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>💎 ContextPrism</h3>
       <p><b>Enterprise Token FinOps & AST Pruner</b></p>
-      <p>High-performance token FinOps gateway analyzing TypeScript & Python ASTs to strip boilerplate (-85% tokens), zero-cost semantic caching, and real-time ROI calculator.</p>
+      <p>High-performance token FinOps gateway analyzing TypeScript & Python ASTs to strip boilerplate (about -35% tokens on its bundled samples), zero-cost semantic caching, and real-time ROI calculator.</p>
       <p><b>Stack:</b> <code>Node.js</code> <code>TypeScript & Python</code> <code>AST FinOps</code> <code>Vite</code></p>
       <a href="https://harshit.buzz/ContextPrism"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/ContextPrism"><b>GitHub Repo ⭐ →</b></a>
     </td>
@@ -87,7 +87,7 @@ I am a **Product Manager and Founder** who builds and ships products from zero t
       <h3>🔥 RoastHub</h3>
       <p><b>The Savage Multi-Roast Machine for Tech & Startups</b></p>
       <p>Client-side tech roaster for startup pitches, GitHub repos, and stacks. 300+ procedural heuristics ($0 offline) + BYOK AI Turbo, high-res thermal receipts, and 1-click viral sharing.</p>
-      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Tailwind</code> <code>html2canvas</code></p>
+      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Tailwind</code> <code>html-to-image</code></p>
       <a href="https://harshit.buzz/RoastHub/"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/RoastHub"><b>GitHub Repo ⭐ →</b></a>
     </td>
     <td width="50%" valign="top">
@@ -228,7 +228,7 @@ FixIT is a three-sided B2B SaaS platform that turns chaotic public bug complaint
 | **BusinessPay**<br/>`BETA` | **B2B AR Collections & Dynamic Discounting Accelerator**<br/>Compresses Days Sales Outstanding (DSO) & unlocks trapped B2B cash flow. | • **Collector Workqueue:** Risk-scored aging buckets with action triggers.<br/>• **Dynamic Discounting Engine:** Real-time APR-based early payment discount math.<br/>• **Buyer Portal Simulation:** Self-serve invoice clearance and Promise-to-Pay (PTP).<br/>• **Tech Stack:** `React 19`, `Express 5`, `better-sqlite3`, `Node.js` | 🌐 **[▶ Launch Web Studio ↗](https://business-tribe.github.io/BusinessPay-Website/)**<br/>🔒 Private IP • *[Request Walkthrough](mailto:hello@harshit.buzz?subject=BusinessPay%20Walkthrough)* |
 | **CollabKaro**<br/>`ALPHA` | **India-First Creator Marketplace & Escrow Milestone OS**<br/>Streamlines brand-creator deals with automated milestone security. | • **Brand & Agency Portal:** Campaign brief generator and creator discovery.<br/>• **Creator Media Kit Hub:** Live metric integration & rate-card generation.<br/>• **Escrow Milestone Engine:** Dual-mode funded milestones & automated payout release.<br/>• **Tech Stack:** `React TS`, `Vite`, `Express`, `PostgreSQL/SQLite` | 🌐 **[▶ Launch Web Studio ↗](https://collab-tribe.github.io/CollabKaro-Website/)**<br/>🔒 Private IP • *[Request Walkthrough](mailto:hello@harshit.buzz?subject=CollabKaro%20Walkthrough)* |
 | **Housy**<br/>`BETA` | **Managed Home Construction, Renovation & Interiors OS**<br/>*"Urban Company for whole home projects"* for remote & NRI owners. | • **Phase-Wise Estimator:** Instant cost breakdowns across 20 cities.<br/>• **Structural Feasibility Advisor:** Algorithmic load-bearing wall & drain slope validation.<br/>• **Photo-Proof Escrow:** Milestone funds released strictly upon photo sign-off.<br/>• **Tech Stack:** `Next.js 15 (App Router)`, `Tailwind 4`, `TypeScript`, `Vitest (265 tests)` | 🌐 **[▶ Launch Web Studio ↗](https://habitat-tribe.github.io/Housy-Website/)**<br/>🔒 Private IP • *[Request Walkthrough](mailto:hello@harshit.buzz?subject=Housy%20Walkthrough)* |
-| **Hinged**<br/>`BETA` | **WhatsApp-Native Wedding Coordination Operating System**<br/>Eliminates spreadsheet collapse, guest overruns & function snooping. | • **Scoped Mobile Portal:** WhatsApp-delivered links resolving only to invited functions.<br/>• **3 Cultural Themes:** Royal Marwar, Modern Minimalist, and Pastel Bliss.<br/>• **Coordinator Command Center:** CSV roster import & live plate headcount analytics.<br/>• **Tech Stack:** `Next.js 14`, `TypeScript`, `Tailwind CSS`, `Zod`, `Supabase / SQLite`, `PapaParse` | 🌐 **[▶ Launch Web Studio ↗](https://wedding-tribe.github.io/Hinged-Website/)**<br/>🔒 Private IP • *[Request Walkthrough](mailto:hello@harshit.buzz?subject=Hinged%20Walkthrough)* |
+| **Hinged**<br/>`BETA` | **WhatsApp-Native Wedding Coordination Operating System**<br/>Eliminates spreadsheet collapse, guest overruns & function snooping. | • **Scoped Mobile Portal:** WhatsApp-delivered links resolving only to invited functions.<br/>• **3 Cultural Themes:** Royal Marwar, Modern Minimalist, and Pastel Bliss.<br/>• **Coordinator Command Center:** CSV roster import & live plate headcount analytics.<br/>• **Tech Stack:** `Next.js 14`, `TypeScript`, `Tailwind CSS`, `Zod`, `node:sqlite`, `PapaParse` | 🌐 **[▶ Launch Web Studio ↗](https://wedding-tribe.github.io/Hinged-Website/)**<br/>🔒 Private IP • *[Request Walkthrough](mailto:hello@harshit.buzz?subject=Hinged%20Walkthrough)* |
 
 ---
 
