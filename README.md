@@ -102,8 +102,8 @@ I am a **Product Manager and Founder** who builds and ships products from zero t
     <td colspan="2" valign="top">
       <h3>🛒 Usefolio</h3>
       <p><b>Invest in What You Use: Investing Literacy for Beginners in India</b></p>
-      <p>Starts from the products in your day and shows the listed companies behind them. Persona-based starter packs, 12-month price charts, P/E, debt and profit explained in plain language, and side-by-side competitor comparisons. Educational only, not investment advice.</p>
-      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Vite</code> <code>Python data script</code> <code>GitHub Pages</code></p>
+      <p>Starts from the products in your day and shows the listed companies behind them. Persona-based starter packs, 12-month price charts, P/E, debt and profit explained in plain language, and side-by-side competitor comparisons. Also tracks daily petrol and diesel prices in four metros, plus estimated gold, silver and crude prices in rupees, refreshed every weekday by GitHub Actions. Educational only, not investment advice.</p>
+      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Vite</code> <code>Python data pipeline</code> <code>GitHub Actions</code> <code>GitHub Pages</code></p>
       <a href="https://harshit.buzz/Usefolio/"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/Usefolio"><b>GitHub Repo ⭐ →</b></a>
     </td>
   </tr>
