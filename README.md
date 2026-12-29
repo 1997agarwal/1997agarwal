@@ -129,23 +129,30 @@ I am a **Product Manager and Founder** who builds and ships products from zero t
 
 ## 👑 Flagship Founder Startups
 
-> *Dual 0→1 startup ventures architected and launched as independent operating systems.*
+> *Two private company bets (Trippy &amp; FixIT) and one live MIT open-source consumer product (Usefolio).*
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>🏕️ Trippy</h3>
-      <p><b>Consumer TravelTech AI & Solo-Travel Network</b></p>
+      <p><b>Consumer TravelTech AI &amp; Solo-Travel Network</b></p>
       <p><i>"Going solo does not mean going alone."</i> Connects compatible travelers and equips tour operators, riding clubs, and hostels with an all-in-one host CRM across 5 surfaces.</p>
-      <p><b>Status:</b> <code>Active Beta</code> • <b>Stack:</b> <code>React 18</code> <code>Node 22</code> <code>Docker</code></p>
-      <a href="https://nomad-tribe.github.io/trippy-website/"><b>▶ Experience Trippy Live App ↗</b></a> &nbsp;|&nbsp; <a href="mailto:hello@harshit.buzz?subject=Trippy%20Inquiry"><b>Connect 🤝</b></a>
+      <p><b>Model:</b> <code>Company · Private</code><br/><b>Status:</b> <code>Early Release</code> • <code>React 18</code> <code>Node 22</code></p>
+      <a href="https://nomad-tribe.github.io/trippy-website/"><b>▶ Live App ↗</b></a> &nbsp;|&nbsp; <a href="mailto:hello@harshit.buzz?subject=Trippy%20Inquiry"><b>Connect</b></a>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>🛠️ FixIT</h3>
-      <p><b>B2B SaaS Feedback-to-Fix & Bounty Escrow Engine</b></p>
+      <p><b>B2B SaaS Feedback-to-Fix &amp; Bounty Escrow Engine</b></p>
       <p><i>"Report it once. See it fixed. Get paid for the fix."</i> Turns chaotic bug reports and app store negative reviews into validated, paid fixes with a balanced 75/10/15 escrow ledger.</p>
-      <p><b>Status:</b> <code>Active Beta</code> • <b>Stack:</b> <code>React 19</code> <code>Tailwind 4</code> <code>Express 5</code></p>
-      <a href="https://technocrat-tribe.github.io/FixIT-Website/"><b>▶ Experience FixIT Live App ↗</b></a> &nbsp;|&nbsp; <a href="mailto:hello@harshit.buzz?subject=FixIT%20Inquiry"><b>Connect 🤝</b></a>
+      <p><b>Model:</b> <code>Company · Private</code><br/><b>Status:</b> <code>Early Release</code> • <code>React 19</code> <code>Express 5</code></p>
+      <a href="https://technocrat-tribe.github.io/FixIT-Website/"><b>▶ Live App ↗</b></a> &nbsp;|&nbsp; <a href="mailto:hello@harshit.buzz?subject=FixIT%20Inquiry"><b>Connect</b></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>📊 Usefolio</h3>
+      <p><b>Consumer FinEd &amp; Everyday Brand Investing</b></p>
+      <p><i>"Know who's behind what you use."</i> Maps 56 everyday Indian brands across 89 listed companies with PPAC fuel prices, 5 Decode lessons, and audited segment splits. Educational only.</p>
+      <p><b>Model:</b> <code>Open Source · MIT</code><br/><b>Status:</b> <code>Live</code> • <code>React 18</code> <code>TS</code> <code>Python</code></p>
+      <a href="https://harshit.buzz/Usefolio/"><b>▶ Live App ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/Usefolio"><b>GitHub ⭐</b></a>
     </td>
   </tr>
 </table>
