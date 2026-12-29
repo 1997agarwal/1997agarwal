@@ -56,14 +56,14 @@ I am a **Product Manager and Founder** who builds and ships products from zero t
       <p><b>Autonomous Discovery-to-Spec Engine</b></p>
       <p>A 3-stage agent pipeline converting customer discovery calls into master PRDs, Gherkin BDD stories, and Linear tickets. Features 1-click PRD export & 3-scenario testing.</p>
       <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Linear API</code> <code>JSON file store</code></p>
-      <a href="https://harshit.buzz/SpecForge"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/SpecForge"><b>GitHub Repo ⭐ →</b></a>
+      <a href="https://specforge.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/SpecForge"><b>GitHub Repo ⭐ →</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>💎 ContextPrism</h3>
       <p><b>Enterprise Token FinOps & AST Pruner</b></p>
       <p>High-performance token FinOps gateway analyzing TypeScript & Python ASTs to strip boilerplate (about -35% tokens on its bundled samples), zero-cost semantic caching, and real-time ROI calculator.</p>
       <p><b>Stack:</b> <code>Node.js</code> <code>TypeScript & Python</code> <code>AST FinOps</code> <code>Vite</code></p>
-      <a href="https://harshit.buzz/ContextPrism"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/ContextPrism"><b>GitHub Repo ⭐ →</b></a>
+      <a href="https://contextprism.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/ContextPrism"><b>GitHub Repo ⭐ →</b></a>
     </td>
   </tr>
   <tr>
@@ -72,14 +72,14 @@ I am a **Product Manager and Founder** who builds and ships products from zero t
       <p><b>AI-Native Tactical Strategy Arena</b></p>
       <p>Breaks the 1,000-year-old Tic-Tac-Toe draw loop with plain-English persuasion, 3 AI Arbiter personalities, dynamic grid mutations, and cascading Sudden Death.</p>
       <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Gemini AI</code> <code>GitHub Pages</code></p>
-      <a href="https://harshit.buzz/TicTacCourt"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/TicTacCourt"><b>GitHub Repo ⭐ →</b></a>
+      <a href="https://tictaccourt.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/TicTacCourt"><b>GitHub Repo ⭐ →</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>🧠 BrainGym</h3>
       <p><b>Cognitive Resistance Training Arena</b></p>
       <p>Daily mental workouts counteracting AI-induced cognitive atrophy. Features Fermi speed drills, Hallucination Hunter audits, spatial Memory Fortress, and offline judges.</p>
       <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Web Audio</code> <code>GitHub Pages</code></p>
-      <a href="https://harshit.buzz/BrainGym"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/BrainGym"><b>GitHub Repo ⭐ →</b></a>
+      <a href="https://braingym.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/BrainGym"><b>GitHub Repo ⭐ →</b></a>
     </td>
   </tr>
   <tr>
@@ -88,14 +88,14 @@ I am a **Product Manager and Founder** who builds and ships products from zero t
       <p><b>The Savage Multi-Roast Machine for Tech & Startups</b></p>
       <p>Client-side tech roaster for startup pitches, GitHub repos, and stacks. 300+ procedural heuristics ($0 offline) + BYOK AI Turbo, high-res thermal receipts, and 1-click viral sharing.</p>
       <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Tailwind</code> <code>html-to-image</code></p>
-      <a href="https://harshit.buzz/RoastHub/"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/RoastHub"><b>GitHub Repo ⭐ →</b></a>
+      <a href="https://roasthub.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/RoastHub"><b>GitHub Repo ⭐ →</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>🔍 ReverseUI</h3>
       <p><b>Zero-Server Web UI & Motion Decompiler</b></p>
       <p>Deconstructs any web snippet, minified DOM, or CSS animation into clean React 18 + Tailwind + Framer Motion in &lt;5ms. 4-stage REA pipeline, $0/mo cost, 24 vitests.</p>
       <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Tailwind</code> <code>Framer Motion</code></p>
-      <a href="https://harshit.buzz/ReverseUI/"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/ReverseUI"><b>GitHub Repo ⭐ →</b></a>
+      <a href="https://reverseui.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/ReverseUI"><b>GitHub Repo ⭐ →</b></a>
     </td>
   </tr>
   <tr>
@@ -104,7 +104,7 @@ I am a **Product Manager and Founder** who builds and ships products from zero t
       <p><b>Invest in What You Use: Investing Literacy for Beginners in India</b></p>
       <p>Starts from the products in your day and shows the listed companies behind them. Persona-based starter packs, 12-month price charts, P/E, debt and profit explained in plain language, and side-by-side competitor comparisons. Also tracks daily petrol and diesel prices in four metros, plus estimated gold, silver and crude prices in rupees, refreshed every weekday by GitHub Actions. Educational only, not investment advice.</p>
       <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Vite</code> <code>Python data pipeline</code> <code>GitHub Actions</code> <code>GitHub Pages</code></p>
-      <a href="https://harshit.buzz/Usefolio/"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/Usefolio"><b>GitHub Repo ⭐ →</b></a>
+      <a href="https://usefolio.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/Usefolio"><b>GitHub Repo ⭐ →</b></a>
     </td>
   </tr>
 </table>
@@ -152,7 +152,7 @@ I am a **Product Manager and Founder** who builds and ships products from zero t
       <p><b>Consumer FinEd &amp; Everyday Brand Investing</b></p>
       <p><i>"Know who's behind what you use."</i> Maps 56 everyday Indian brands across 89 listed companies with PPAC fuel prices, 5 Decode lessons, and audited segment splits. Educational only.</p>
       <p><b>Model:</b> <code>Open Source · MIT</code><br/><b>Status:</b> <code>Live</code> • <code>React 18</code> <code>TS</code> <code>Python</code></p>
-      <a href="https://harshit.buzz/Usefolio/"><b>▶ Live App ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/Usefolio"><b>GitHub ⭐</b></a>
+      <a href="https://usefolio.harshit.buzz"><b>▶ Live App ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/Usefolio"><b>GitHub ⭐</b></a>
     </td>
   </tr>
 </table>
