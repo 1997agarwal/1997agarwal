@@ -44,92 +44,9 @@ I am a **Product Manager and Founder** who builds and ships products from zero t
 
 ---
 
-## ⚡ Open Source Projects
-
-> *Developer tools built for the modern AI engineering era. These projects are **100% public, open-source, and actively maintained**. Explore the codebase, fork, and feel free to contribute!*  
-> **⭐ If you find these tools useful, dropping a star on GitHub means the world!**
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛠️ SpecForge</h3>
-      <p><b>Autonomous Discovery-to-Spec Engine</b></p>
-      <p>A 3-stage agent pipeline converting customer discovery calls into master PRDs, Gherkin BDD stories, and Linear tickets. Features 1-click PRD export & 3-scenario testing.</p>
-      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Linear API</code> <code>JSON file store</code></p>
-      <a href="https://specforge.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/SpecForge"><b>GitHub Repo ⭐ →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💎 ContextPrism</h3>
-      <p><b>Enterprise Token FinOps & AST Pruner</b></p>
-      <p>High-performance token FinOps gateway analyzing TypeScript & Python ASTs to strip boilerplate (about -35% tokens on its bundled samples), zero-cost semantic caching, and real-time ROI calculator.</p>
-      <p><b>Stack:</b> <code>Node.js</code> <code>TypeScript & Python</code> <code>AST FinOps</code> <code>Vite</code></p>
-      <a href="https://contextprism.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/ContextPrism"><b>GitHub Repo ⭐ →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚖️ TicTacCourt</h3>
-      <p><b>AI-Native Tactical Strategy Arena</b></p>
-      <p>Breaks the 1,000-year-old Tic-Tac-Toe draw loop with plain-English persuasion, 3 AI Arbiter personalities, dynamic grid mutations, and cascading Sudden Death.</p>
-      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Gemini AI</code> <code>GitHub Pages</code></p>
-      <a href="https://tictaccourt.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/TicTacCourt"><b>GitHub Repo ⭐ →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 BrainGym</h3>
-      <p><b>Cognitive Resistance Training Arena</b></p>
-      <p>Daily mental workouts counteracting AI-induced cognitive atrophy. Features Fermi speed drills, Hallucination Hunter audits, spatial Memory Fortress, and offline judges.</p>
-      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Web Audio</code> <code>GitHub Pages</code></p>
-      <a href="https://braingym.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/BrainGym"><b>GitHub Repo ⭐ →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔥 RoastHub</h3>
-      <p><b>The Savage Multi-Roast Machine for Tech & Startups</b></p>
-      <p>Client-side tech roaster for startup pitches, GitHub repos, and stacks. 300+ procedural heuristics ($0 offline) + BYOK AI Turbo, high-res thermal receipts, and 1-click viral sharing.</p>
-      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Tailwind</code> <code>html-to-image</code></p>
-      <a href="https://roasthub.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/RoastHub"><b>GitHub Repo ⭐ →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔍 ReverseUI</h3>
-      <p><b>Zero-Server Web UI & Motion Decompiler</b></p>
-      <p>Deconstructs any web snippet, minified DOM, or CSS animation into clean React 18 + Tailwind + Framer Motion in &lt;5ms. 4-stage REA pipeline, $0/mo cost, 24 vitests.</p>
-      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Tailwind</code> <code>Framer Motion</code></p>
-      <a href="https://reverseui.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/ReverseUI"><b>GitHub Repo ⭐ →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🛒 Usefolio</h3>
-      <p><b>Invest in What You Use: Investing Literacy for Beginners in India</b></p>
-      <p>Starts from the products in your day and shows the listed companies behind them. Persona-based starter packs, 12-month price charts, P/E, debt and profit explained in plain language, and side-by-side competitor comparisons. Also tracks daily petrol and diesel prices in four metros, plus estimated gold, silver and crude prices in rupees, refreshed every weekday by GitHub Actions. Educational only, not investment advice.</p>
-      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Vite</code> <code>Python data pipeline</code> <code>GitHub Actions</code> <code>GitHub Pages</code></p>
-      <a href="https://usefolio.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/Usefolio"><b>GitHub Repo ⭐ →</b></a>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🤝 Hackathons & Team Projects
-
-<table width="100%">
-  <tr>
-    <td valign="top">
-      <h3>🦉 Owlditor &nbsp;<code>Stripe "Make it Count" Hackathon · Dec 2026</code></h3>
-      <p><b>"No clause, no charge." — B2B Contract-to-Stripe Billing Verification &amp; Buyer Pre-Invoice Portal</b></p>
-      <p>Team build co-authored with <b>Abhishek Yadav</b>. Parses signed SaaS PDF order forms with verbatim clause quote checks, compiles terms into Stripe Billing (Meters, Subscription Schedules, prepaid Credit Grants), verifies 6 usage scenarios across Stripe Test Clocks behind a <b>Notary Gate</b>, and gives buyers a clause-linked invoice portal (<code>/portal/[id]</code>) with live Stripe Credit Notes. Also includes idempotent usage ingest and a failed-renewal exception queue.</p>
-      <p><b>Stack:</b> <code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>Stripe SDK 23</code> <code>Drizzle (SQLite/PG)</code> <code>unpdf</code></p>
-      <a href="https://harshit.buzz/Owlditor-Product-Deck.pdf"><b>📄 View Product &amp; Demo Deck (PDF) ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/ydvabhee/Owlditor"><b>View Shared Repository (ydvabhee/Owlditor) ↗</b></a>
-    </td>
-  </tr>
-</table>
-
----
-
 ## 👑 Startups I Founded
 
-> *Two private company bets (Trippy &amp; FixIT) and one live MIT open-source consumer product (Usefolio).*
+> *Products I'm building from scratch as founder — two aimed at becoming independent companies (Trippy, FixIT) and one free, open-source app (Usefolio).*
 
 <table width="100%">
   <tr>
@@ -231,9 +148,75 @@ FixIT is a three-sided B2B SaaS platform that turns chaotic public bug complaint
 
 ---
 
+## ⚡ Open Source Projects
+
+> *Free AI tools, developer utilities, and experiments whose code is public for anyone to try, use, or build on (MIT license). **⭐ Dropping a star on GitHub means the world!***
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛠️ SpecForge</h3>
+      <p><b>Autonomous Discovery-to-Spec Engine</b></p>
+      <p>A 3-stage agent pipeline converting customer discovery calls into master PRDs, Gherkin BDD stories, and Linear tickets. Features 1-click PRD export & 3-scenario testing.</p>
+      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Linear API</code> <code>JSON file store</code></p>
+      <a href="https://specforge.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/SpecForge"><b>GitHub Repo ⭐ →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💎 ContextPrism</h3>
+      <p><b>Enterprise Token FinOps & AST Pruner</b></p>
+      <p>High-performance token FinOps gateway analyzing TypeScript & Python ASTs to strip boilerplate (about -35% tokens on its bundled samples), zero-cost semantic caching, and real-time ROI calculator.</p>
+      <p><b>Stack:</b> <code>Node.js</code> <code>TypeScript & Python</code> <code>AST FinOps</code> <code>Vite</code></p>
+      <a href="https://contextprism.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/ContextPrism"><b>GitHub Repo ⭐ →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚖️ TicTacCourt</h3>
+      <p><b>AI-Native Tactical Strategy Arena</b></p>
+      <p>Breaks the 1,000-year-old Tic-Tac-Toe draw loop with plain-English persuasion, 3 AI Arbiter personalities, dynamic grid mutations, and cascading Sudden Death.</p>
+      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Gemini AI</code> <code>GitHub Pages</code></p>
+      <a href="https://tictaccourt.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/TicTacCourt"><b>GitHub Repo ⭐ →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 BrainGym</h3>
+      <p><b>Cognitive Resistance Training Arena</b></p>
+      <p>Daily mental workouts counteracting AI-induced cognitive atrophy. Features Fermi speed drills, Hallucination Hunter audits, spatial Memory Fortress, and offline judges.</p>
+      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Web Audio</code> <code>GitHub Pages</code></p>
+      <a href="https://braingym.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/BrainGym"><b>GitHub Repo ⭐ →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔥 RoastHub</h3>
+      <p><b>The Savage Multi-Roast Machine for Tech & Startups</b></p>
+      <p>Client-side tech roaster for startup pitches, GitHub repos, and stacks. 300+ procedural heuristics ($0 offline) + BYOK AI Turbo, high-res thermal receipts, and 1-click viral sharing.</p>
+      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Tailwind</code> <code>html-to-image</code></p>
+      <a href="https://roasthub.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/RoastHub"><b>GitHub Repo ⭐ →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔍 ReverseUI</h3>
+      <p><b>Zero-Server Web UI & Motion Decompiler</b></p>
+      <p>Deconstructs any web snippet, minified DOM, or CSS animation into clean React 18 + Tailwind + Framer Motion in &lt;5ms. 4-stage REA pipeline, $0/mo cost, 24 vitests.</p>
+      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Tailwind</code> <code>Framer Motion</code></p>
+      <a href="https://reverseui.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/ReverseUI"><b>GitHub Repo ⭐ →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🛒 Usefolio</h3>
+      <p><b>Invest in What You Use: Investing Literacy for Beginners in India</b></p>
+      <p>Starts from the products in your day and shows the listed companies behind them. Persona-based starter packs, 12-month price charts, P/E, debt and profit explained in plain language, and side-by-side competitor comparisons. Also tracks daily petrol and diesel prices in four metros, plus estimated gold, silver and crude prices in rupees, refreshed every weekday by GitHub Actions. Educational only, not investment advice.</p>
+      <p><b>Stack:</b> <code>React 18</code> <code>TypeScript</code> <code>Vite</code> <code>Python data pipeline</code> <code>GitHub Actions</code> <code>GitHub Pages</code></p>
+      <a href="https://usefolio.harshit.buzz"><b>▶ Play Live Demo ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/1997agarwal/Usefolio"><b>GitHub Repo ⭐ →</b></a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🏛️ Product Builds
 
-> *6 end-to-end platforms I designed and built independently to solve real business and consumer problems — 4 in beta, 2 in alpha. Code is private; live interactive product studios and walkthroughs are available below.*
+> *Working platforms I built independently to test real business ideas. The code is private — happy to walk you through any of them.*
 
 | Product Build | Problem & Market Thesis | Key Product Innovations & Architecture | Interactive Studio & Access |
 |---|---|---|:---:|
@@ -243,6 +226,22 @@ FixIT is a three-sided B2B SaaS platform that turns chaotic public bug complaint
 | **CollabKaro**<br/>`ALPHA` | **India-First Creator Marketplace & Escrow Milestone OS**<br/>Streamlines brand-creator deals with automated milestone security. | • **Brand & Agency Portal:** Campaign brief generator and creator discovery.<br/>• **Creator Media Kit Hub:** Live metric integration & rate-card generation.<br/>• **Escrow Milestone Engine:** Dual-mode funded milestones & automated payout release.<br/>• **Tech Stack:** `React TS`, `Vite`, `Express`, `PostgreSQL/SQLite` | 🌐 **[▶ Launch Web Studio ↗](https://collab-tribe.github.io/CollabKaro-Website/)**<br/>🔒 Private IP • *[Request Walkthrough](mailto:hello@harshit.buzz?subject=CollabKaro%20Walkthrough)* |
 | **Housy**<br/>`BETA` | **Managed Home Construction, Renovation & Interiors OS**<br/>*"Urban Company for whole home projects"* for remote & NRI owners. | • **Phase-Wise Estimator:** Instant cost breakdowns across 20 cities.<br/>• **Structural Feasibility Advisor:** Algorithmic load-bearing wall & drain slope validation.<br/>• **Photo-Proof Escrow:** Milestone funds released strictly upon photo sign-off.<br/>• **Tech Stack:** `Next.js 15 (App Router)`, `Tailwind 4`, `TypeScript`, `Vitest (265 tests)` | 🌐 **[▶ Launch Web Studio ↗](https://habitat-tribe.github.io/Housy-Website/)**<br/>🔒 Private IP • *[Request Walkthrough](mailto:hello@harshit.buzz?subject=Housy%20Walkthrough)* |
 | **Hinged**<br/>`BETA` | **WhatsApp-Native Wedding Coordination Operating System**<br/>Eliminates spreadsheet collapse, guest overruns & function snooping. | • **Scoped Mobile Portal:** WhatsApp-delivered links resolving only to invited functions.<br/>• **3 Cultural Themes:** Royal Marwar, Modern Minimalist, and Pastel Bliss.<br/>• **Coordinator Command Center:** CSV roster import & live plate headcount analytics.<br/>• **Tech Stack:** `Next.js 14`, `TypeScript`, `Tailwind CSS`, `Zod`, `node:sqlite`, `PapaParse` | 🌐 **[▶ Launch Web Studio ↗](https://wedding-tribe.github.io/Hinged-Website/)**<br/>🔒 Private IP • *[Request Walkthrough](mailto:hello@harshit.buzz?subject=Hinged%20Walkthrough)* |
+
+---
+
+## 🤝 Hackathons & Team Projects
+
+<table width="100%">
+  <tr>
+    <td valign="top">
+      <h3>🦉 Owlditor &nbsp;<code>Stripe "Make it Count" Hackathon · Dec 2026</code></h3>
+      <p><b>"No clause, no charge." — B2B Contract-to-Stripe Billing Verification &amp; Buyer Pre-Invoice Portal</b></p>
+      <p>Team build co-authored with <b>Abhishek Yadav</b>. Parses signed SaaS PDF order forms with verbatim clause quote checks, compiles terms into Stripe Billing (Meters, Subscription Schedules, prepaid Credit Grants), verifies 6 usage scenarios across Stripe Test Clocks behind a <b>Notary Gate</b>, and gives buyers a clause-linked invoice portal (<code>/portal/[id]</code>) with live Stripe Credit Notes. Also includes idempotent usage ingest and a failed-renewal exception queue.</p>
+      <p><b>Stack:</b> <code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>Stripe SDK 23</code> <code>Drizzle (SQLite/PG)</code> <code>unpdf</code></p>
+      <a href="https://harshit.buzz/Owlditor-Product-Deck.pdf"><b>📄 View Product &amp; Demo Deck (PDF) ↗</b></a> &nbsp;|&nbsp; <a href="https://github.com/ydvabhee/Owlditor"><b>View Shared Repository (ydvabhee/Owlditor) ↗</b></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
