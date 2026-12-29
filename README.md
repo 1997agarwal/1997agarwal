@@ -146,6 +146,42 @@ FixIT is a three-sided B2B SaaS platform that turns chaotic public bug complaint
   </a>
 </p>
 
+<br/>
+
+### 📊 3. Usefolio — Consumer FinEd & Everyday Brand Investing
+> *"Know who's behind what you use."*  
+> **Role:** Creator & Product Architect | **Stage:** Live · MIT Open Source | **Repo:** [1997agarwal/Usefolio](https://github.com/1997agarwal/Usefolio)
+
+Usefolio is an educational-only consumer finance product that flips beginner investing on its head: instead of candlesticks and ticker jargon, users start from everyday brands they already buy in India and learn about the listed companies behind them in plain English — with honest caveats wherever a ratio can mislead and zero buy/sell advice.
+
+<table width="100%">
+  <tr>
+    <td width="25%" align="center"><h3>Everyday-First Discovery</h3><p>56 Indian brands mapped across 89 NSE companies</p></td>
+    <td width="25%" align="center"><h3>Plain-English Decoding</h3><p>5 interactive lessons with honest ratio caveats</p></td>
+    <td width="25%" align="center"><h3>Automated Daily Data</h3><p>PPAC fuel (32 states/UTs), gold, silver & crude</p></td>
+    <td width="25%" align="center"><h3>Local-First &amp; Open</h3><p>Guest-ready, MIT licensed, zero investment advice</p></td>
+  </tr>
+</table>
+
+* **5 Core Surfaces:** Your Day & Routine Builder, Prices Around You (PPAC fuel prices + commodity estimates), Company Story & Decode (1M/6M/12M charts + side-by-side compare), Business & Ownership Checks (11 audited segment splits & 13 pledge checks), and Personal Study Tools (local reflection notes).
+* **Stack:** `React 18 SPA` • `TypeScript` • `Vite 6` • `Python / yfinance Pipeline` • `GitHub Actions` • `Supabase (optional)` • `47 Tests`
+* 🌐 **Live Web Application:** [**▶ Experience Usefolio Live Web App ↗**](https://usefolio.harshit.buzz)
+* ⭐ **Open Source &amp; Community:** Fully MIT licensed and live — explore the code, run locally, or contribute feedback and brand suggestions on GitHub.
+
+<p align="center">
+  <a href="https://usefolio.harshit.buzz">
+    <img src="https://img.shields.io/badge/▶_Experience_Usefolio_Live_App-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Experience Usefolio Live App" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/1997agarwal/Usefolio">
+    <img src="https://img.shields.io/badge/⭐_Explore_Code_&_Specs_(MIT)-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="Explore Code & Specs" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:hello@harshit.buzz?subject=Usefolio%20Collaboration%20%2F%20Feedback">
+    <img src="https://img.shields.io/badge/🤝_Connect_with_Creator_(Usefolio)-10B981?style=for-the-badge&logoColor=white" alt="Connect with Creator" />
+  </a>
+</p>
+
 ---
 
 ## ⚡ Open Source Projects
